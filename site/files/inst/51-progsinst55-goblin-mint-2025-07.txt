@@ -81,3 +81,7 @@ brew install siderolabs/tap/talosctl
 sudo apt install virtualbox
 
 sudo apt install musescore
+
+sudo apt update
+sudo apt install vlc-plugin-fluidsynth fluid-soundfont-gm fluid-soundfont-gs
+
