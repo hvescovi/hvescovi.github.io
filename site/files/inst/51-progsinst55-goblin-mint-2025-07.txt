@@ -79,3 +79,5 @@ brew trust siderolabs/tap
 brew install siderolabs/tap/talosctl
 
 sudo apt install virtualbox
+
+sudo apt install musescore
